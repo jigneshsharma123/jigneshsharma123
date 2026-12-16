@@ -121,6 +121,17 @@ My primary focus is backend engineering, with hands-on experience in PHP, Larave
   <img alt="Drupal" src="https://img.shields.io/badge/Drupal-0678BE?style=for-the-badge&logo=drupal&logoColor=white" />
 </p>
 
+### 🤖 AI Tools
+
+<p align="left">
+  <img alt="Claude" src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
+  <img alt="Antigravity" src="https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white" />
+  <img alt="Gemini" src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img alt="ChatGPT" src="https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white" />
+  <img alt="Cursor" src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" />
+  <img alt="GitHub Copilot" src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" />
+</p>
+
 ---
 
 ## 🎮 Fun Corner
@@ -229,17 +240,19 @@ A modern website template designed for photography and portfolio websites.
 
 <div align="center">
 
-<img width="100%" alt="GitHub activity graph for jigneshsharma123" src="https://github-readme-activity-graph.vercel.app/graph?username=jigneshsharma123&theme=tokyo-night&hide_border=true" />
+<img alt="GitHub contribution graph for jigneshsharma123" src="https://ghchart.rshah.org/39d353/jigneshsharma123" />
 
 </div>
 
 ---
 
-## 🏆 Trophies
+## 🏆 Achievements
 
 <div align="center">
 
-<img alt="GitHub profile trophies for jigneshsharma123" src="https://github-profile-trophy.vercel.app/?username=jigneshsharma123&theme=onedark&no-frame=true&column=7" />
+<img alt="GitHub followers" src="https://img.shields.io/github/followers/jigneshsharma123?label=Followers&style=for-the-badge&logo=github&logoColor=white&color=302B63" />
+<img alt="GitHub following" src="https://img.shields.io/github/following/jigneshsharma123?label=Following&style=for-the-badge&logo=github&logoColor=white&color=302B63" />
+<img alt="Currently learning Go" src="https://img.shields.io/badge/Currently-Learning_Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
 
 </div>
 
