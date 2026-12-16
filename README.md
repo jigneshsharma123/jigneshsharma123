@@ -5,7 +5,7 @@
 <img width="100%" alt="Jignesh Sharma, Software Developer and Backend Engineer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,50:302B63,100:24243E&height=220&section=header&text=Jignesh%20Sharma&fontSize=52&fontColor=00F5FF&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20Backend%20Engineer&descSize=18&descAlignY=58&descColor=FFFFFF" />
 
 <a href="https://readme-typing-svg.demolab.com">
-<img alt="Typing animation: Building Scalable Web Applications, PHP | Laravel | MySQL, Backend Engineering Enthusiast, API Development and System Optimization, Turning Ideas Into Real Products" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=00F5FF&center=true&vCenter=true&width=700&lines=Building+Scalable+Web+Applications;PHP+%7C+Laravel+%7C+MySQL;Backend+Engineering+Enthusiast;API+Development+%26+System+Optimization;Turning+Ideas+Into+Real+Products" />
+<img alt="Typing animation: Building Scalable Web Applications, PHP and Laravel and MySQL, Backend Engineering Enthusiast, Currently Learning Go, API Development and System Optimization, Turning Ideas Into Real Products" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=00F5FF&center=true&vCenter=true&width=700&lines=Building+Scalable+Web+Applications;PHP+%7C+Laravel+%7C+MySQL;Backend+Engineering+Enthusiast;Currently+Learning+Go;API+Development+%26+System+Optimization;Turning+Ideas+Into+Real+Products" />
 </a>
 
 <br/>
@@ -13,6 +13,20 @@
 <img alt="Profile views counter" src="https://komarev.com/ghpvc/?username=jigneshsharma123&label=PROFILE+VIEWS&color=302B63&style=for-the-badge" />
 
 </div>
+
+---
+
+## 💻 whoami
+
+```bash
+$ whoami
+jignesh-sharma
+
+$ cat status.txt
+> Building backend systems that scale
+> Learning Go, one goroutine at a time
+> Status: ready to build something awesome 🚀
+```
 
 ---
 
@@ -68,6 +82,17 @@ My primary focus is backend engineering, with hands-on experience in PHP, Larave
 
 ---
 
+## 📍 Right Now
+
+| 📍 Right now | |
+|---|---|
+| 🔨 **Building** | Backend-driven web apps with Laravel |
+| 📚 **Learning** | Go and software architecture |
+| 🧪 **Exploring** | Performance tuning and scalable systems |
+| 💬 **Ask me about** | PHP, REST APIs, MySQL query optimization |
+
+---
+
 ## ⚡ Tech Stack & Technologies
 
 ### Backend Development
@@ -92,8 +117,29 @@ My primary focus is backend engineering, with hands-on experience in PHP, Larave
 ### Tools & Platforms
 
 <p align="left">
-  <img alt="Git, GitHub, Postman, WordPress, Drupal, Linux, VS Code" src="https://skillicons.dev/icons?i=git,github,postman,wordpress,drupal,linux,vscode&theme=dark" />
+  <img alt="Git, GitHub, Postman, WordPress, Linux, VS Code" src="https://skillicons.dev/icons?i=git,github,postman,wordpress,linux,vscode&theme=dark" />
+  <img alt="Drupal" src="https://img.shields.io/badge/Drupal-0678BE?style=for-the-badge&logo=drupal&logoColor=white" />
 </p>
+
+---
+
+## 🎮 Fun Corner
+
+> 🕵️ Debugging is detective work, and every bug is a mystery waiting to be solved.
+>
+> ⚡ Golden rule: fix the query before you buy more server.
+>
+> 🌱 Learning rule: build something small every week.
+
+---
+
+## 🗺️ Roadmap
+
+- [x] Build REST APIs and third-party integrations
+- [x] Optimize database queries and background jobs
+- [ ] Get comfortable shipping a production service in Go
+- [ ] Deepen software architecture skills
+- [ ] Write about backend performance lessons learned
 
 ---
 
@@ -174,6 +220,26 @@ A modern website template designed for photography and portfolio websites.
 <br/><br/>
 
 <img width="70%" alt="GitHub contribution streak for jigneshsharma123" src="https://streak-stats.demolab.com?user=jigneshsharma123&theme=tokyonight&hide_border=true&background=0D1117" />
+
+</div>
+
+---
+
+## 📈 Activity Graph
+
+<div align="center">
+
+<img width="100%" alt="GitHub activity graph for jigneshsharma123" src="https://github-readme-activity-graph.vercel.app/graph?username=jigneshsharma123&theme=tokyo-night&hide_border=true" />
+
+</div>
+
+---
+
+## 🏆 Trophies
+
+<div align="center">
+
+<img alt="GitHub profile trophies for jigneshsharma123" src="https://github-profile-trophy.vercel.app/?username=jigneshsharma123&theme=onedark&no-frame=true&column=7" />
 
 </div>
 
