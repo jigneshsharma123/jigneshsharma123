@@ -1,100 +1,170 @@
-# Hey, I'm Jignesh Sharma 👋
+\<!-- ANIMATED HEADER -->
 
-### Software Developer | Backend Engineer | Building Things That Solve Real Problems
+\<div align="center">
 
-I’m a Software Developer passionate about building scalable web applications, backend systems, and practical software solutions.
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,50:302B63,100:24243E&height=200&section=header&text=Jignesh%20Sharma&fontSize=48&fontColor=00F5FF&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20Backend%20Engineer&descSize=17&descAlignY=58&descColor=FFFFFF](https://capsule-render.vercel.app/api?type=waving\&color=0:0F0C29,50:302B63,100:24243E\&height=200\&section=header\&text=Jignesh%20Sharma\&fontSize=48\&fontColor=00F5FF\&animation=fadeIn\&fontAlignY=38\&desc=Software%20Developer%20%7C%20Backend%20Engineer\&descSize=17\&descAlignY=58\&descColor=FFFFFF)" />
 
-I primarily work with **PHP, Laravel, MySQL, and REST APIs**, with hands-on experience in modern web application development using React, Inertia.js, and Tailwind CSS.
+\<!-- TYPING ANIMATION -->
 
-I enjoy understanding how things work under the hood, solving complex problems, optimizing application performance, and turning ideas into functional products.
+\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)"> \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00F5FF&center=true&vCenter=true&width=650&lines=Building+Scalable+Web+Applications;Laravel+%7C+PHP+%7C+MySQL+Developer;Backend+Engineering+Enthusiast;Turning+Ideas+Into+Real+Products;Always+Learning.+Always+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&pause=1000\&color=00F5FF\&center=true\&vCenter=true\&width=650\&lines=Building+Scalable+Web+Applications;Laravel+%7C+PHP+%7C+MySQL+Developer;Backend+Engineering+Enthusiast;Turning+Ideas+Into+Real+Products;Always+Learning.+Always+Building)." alt="Typing SVG" /> \</a>
 
----
+\<br/>
 
-### ⚡ About Me
+\<img src="[https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE+VIEWS&color=302B63&style=for-the-badge](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME\&label=PROFILE+VIEWS\&color=302B63\&style=for-the-badge)" />
 
-- 💻 Software Developer focused on backend engineering.
-- 🚀 Building web applications with Laravel and modern frontend technologies.
-- 🧩 Experienced in API integrations, database optimization, and third-party system integrations.
-- 🏨 Working with real-world PMS, booking systems, and hospitality technology.
-- 🔍 Interested in system architecture, performance optimization, and scalable applications.
-- 🌱 Currently exploring Go and strengthening my software engineering fundamentals.
-- 🎯 Believe in writing clean, maintainable code and learning by building.
+\</div>
 
 ---
 
-### 🛠️ Tech Stack
+## `whoami` 👨‍💻
 
-**Backend Development**
+```php
+<?php
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![CodeIgniter](https://img.shields.io/badge/CodeIgniter-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+class JigneshSharma
+{
+    public string $role = "Software Developer";
+    public string $focus = "Backend Engineering";
 
-**Frontend Development**
+    public array $languages = [
+        "PHP", "JavaScript", "SQL"
+    ];
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Inertia.js](https://img.shields.io/badge/Inertia.js-9553E9?style=for-the-badge&logo=inertia&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+    public array $frameworks = [
+        "Laravel", "CodeIgniter", "React",
+        "Inertia.js", "Tailwind CSS"
+    ];
 
-**Database & Tools**
+    public array $interests = [
+        "System Design",
+        "API Development",
+        "Performance Optimization",
+        "Scalable Applications"
+    ];
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![Drupal](https://img.shields.io/badge/Drupal-0678BE?style=for-the-badge&logo=drupal&logoColor=white)
+    public string $currentlyLearning = "Go";
 
----
+    public function mindset(): string
+    {
+        return "Build. Break. Learn. Improve.";
+    }
+}
+```
 
-### 🚀 What I Work On
+I'm a Software Developer passionate about building reliable, scalable, and efficient web applications.
 
-- **Backend Engineering:** Developing robust application logic and maintainable backend architectures.
-- **API Development & Integration:** Building and integrating REST APIs with external platforms.
-- **Database Engineering:** Writing optimized SQL queries and working with relational databases.
-- **Performance Optimization:** Identifying bottlenecks and improving application efficiency.
-- **Full-Stack Development:** Building modern interfaces using Laravel, React, Inertia.js, and Tailwind CSS.
-- **System Integrations:** Working with booking platforms, PMS solutions, and third-party services.
+My primary focus is backend development, with hands-on experience in Laravel, PHP, MySQL, API integrations, and modern web technologies.
 
----
-
-### 📌 Featured Projects
-
-| Project | Description | Tech Stack |
-|---|---|---|
-| LitePMS | Property Management System focused on performance and scalability. | Laravel, MySQL, Redis, React |
-| Lumière | Modern website template for premium photography and portfolio websites. | Laravel, Tailwind CSS |
-| Developer Experiments | Exploring backend engineering, APIs, integrations, and new technologies. | PHP, Go, MySQL |
+I enjoy solving real-world engineering problems, optimizing application performance, and building products that make a difference.
 
 ---
 
-### 📊 GitHub Overview
+## ⚡ Tech Arsenal
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
+### Backend
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true)
+\<p align="left"> \<img src="[https://skillicons.dev/icons?i=php,laravel,go](https://skillicons.dev/icons?i=php,laravel,go)" /> \</p>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true)
+### Frontend
+
+\<p align="left"> \<img src="[https://skillicons.dev/icons?i=react,js,html,css,tailwind](https://skillicons.dev/icons?i=react,js,html,css,tailwind)" /> \</p>
+
+### Database & Infrastructure
+
+\<p align="left"> \<img src="[https://skillicons.dev/icons?i=mysql,redis,rabbitmq,docker](https://skillicons.dev/icons?i=mysql,redis,rabbitmq,docker)" /> \</p>
+
+### Tools & Platforms
+
+\<p align="left"> \<img src="[https://skillicons.dev/icons?i=git,github,postman,wordpress,linux,vscode](https://skillicons.dev/icons?i=git,github,postman,wordpress,linux,vscode)" /> \</p>
 
 ---
 
-### 💡 My Development Philosophy
+## 🚀 What I Build
 
-> Don't just make it work. Understand it, optimize it, and make it better.
+\<table> \<tr> \<td width="50%">
 
-I believe great software comes from curiosity, consistency, problem-solving, and a willingness to keep learning.
+### ⚙️ Backend Engineering
+
+Building maintainable backend systems and business logic using PHP and Laravel.
+
+\</td> \<td width="50%">
+
+### 🔌 API Development
+
+Developing and integrating REST APIs and third-party platforms.
+
+\</td> \</tr> \<tr> \<td width="50%">
+
+### 🗄️ Database Engineering
+
+Working with MySQL, Redis, query optimization, and data management.
+
+\</td> \<td width="50%">
+
+### 🚀 Performance
+
+Investigating bottlenecks and improving application performance.
+
+\</td> \</tr> \</table>
 
 ---
 
-### 🤝 Let's Connect
+## 🏗️ Featured Projects
 
-I'm always interested in connecting with developers, exploring new technologies, and discussing interesting software engineering ideas.
+| Project           | Description                                                             | Technologies                 |
+| :---------------- | :---------------------------------------------------------------------- | :--------------------------- |
+| **LitePMS**       | Property Management System with a focus on performance and scalability. | Laravel, MySQL, Redis, React |
+| **Lumière**       | Modern website template for photography and portfolio websites.         | Laravel, Tailwind CSS        |
+| **Developer Lab** | Experiments with APIs, backend architecture and new technologies.       | PHP, Go, MySQL               |
 
-**Thanks for stopping by! ⭐**
+---
 
-*Building. Learning. Improving. One commit at a time.*
+## 📊 GitHub Analytics
+
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+
+\<br/>\<br/>
+
+\<img width="70%" src="[https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=0D1117](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME\&theme=tokyonight\&hide_border=true\&background=0D1117)" />
+
+\</div>
+
+---
+
+## 🐍 Contribution Activity
+
+\<div align="center">
+
+\<img src="[https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake" width="100%" />
+
+\</div>
+
+---
+
+## 💭 Developer Mindset
+
+\<div align="center">
+
+### "First make it work. Then make it right. Then make it fast."
+
+**Code is not just about writing lines. It's about solving problems.**
+
+\<br/>
+
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:302B63,100:0F0C29&height=3&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=0:302B63,100:0F0C29\&height=3\&section=footer)" />
+
+### Let's Connect & Build Something Awesome 🚀
+
+\<a href="[https://github.com/YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)">
+\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
+
+\<br/>\<br/>
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:24243E,50:302B63,100:0F0C29&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:24243E,50:302B63,100:0F0C29\&height=110\&section=footer)" />
+
+\</div>
